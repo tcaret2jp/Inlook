@@ -1,0 +1,17 @@
+[Unit]
+Description=Inlook mail client
+After=network-online.target
+StartLimitIntervalSec=300
+StartLimitBurst=10
+
+[Service]
+WorkingDirectory=@DIR@
+ExecStart=@NODE@ dist/main.js
+Restart=always
+RestartSec=5
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=default.target

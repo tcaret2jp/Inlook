@@ -1,0 +1,31 @@
+{
+  "name": "inlook",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "start": "node dist/main.js",
+    "demo": "tsc -p . && INLOOK_DEMO=1 node dist/main.js",
+    "setup": "node deploy/setup.mjs",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.13",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "better-sqlite3": "^12.11.1",
+    "hono": "^4.13.28",
+    "nodemailer": "^11.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^20.19.43",
+    "@types/nodemailer": "^8.0.2",
+    "typescript": "^7.1.2",
+    "vitest": "^4.1.12"
+  }
+}

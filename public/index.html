@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inlook</title>
+<link rel="icon" href="/icon.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<nav id="side"></nav>
+<section id="list">
+  <header>
+    <button class="icon only-small" id="menu" aria-label="メニュー"></button>
+    <label id="search"><span></span><input type="search" placeholder="検索" aria-label="検索"></label>
+    <button class="icon" id="refresh" aria-label="更新"></button>
+  </header>
+  <div id="bulk" hidden></div>
+  <ul id="rows"></ul>
+</section>
+<main id="reader"></main>
+<button id="new" aria-label="新規メール"></button>
+<dialog id="composer"></dialog>
+<dialog id="sheet"></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
