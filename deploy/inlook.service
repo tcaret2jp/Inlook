@@ -11,7 +11,8 @@ Restart=always
 RestartSec=5
 UMask=0077
 NoNewPrivileges=yes
-PrivateTmp=yes
+# No PrivateTmp or other sandboxing here: in a user service it creates a user namespace,
+# where root shows up as another uid and the check in src/peer.ts refuses everyone.
 
 [Install]
 WantedBy=default.target
